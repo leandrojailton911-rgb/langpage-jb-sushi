@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JB Sushi Delivery | O Melhor Sushi de Ibirapitanga-BA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#050505',
+                            card: '#0a0a0a',
+                            accent: '#FF334B',
+                            gold: '#E5C158',
+                            muted: '#A1A1AA'
+                        }
+                    },
+                    fontFamily: {
+                        display: ['Syne', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <style>
+        body {
+            background-color: #050505;
+            color: #F4F4F5;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        .glass {
+            background: rgba(10, 10, 10, 0.65);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-card {
+            background: rgba(18, 18, 18, 0.5);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .marquee-content {
+            display: flex;
+            animation: marquee 25s linear infinite;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-accent selection:text-white">
+
+    <header class="fixed top-0 left-0 right-0 z-50 px-6 py-4 transition-all duration-300">
+        <div class="max-w-7xl mx-auto flex items-center justify-between glass rounded-2xl px-6 py-3">
+            <a href="#" class="font-display text-2xl font-extrabold tracking-tighter text-white flex items-center gap-2">
+                <span class="text-brand-accent">JB</span> SUSHI
+            </a>
+
+            <a href="https://api.whatsapp.com/send?phone=5573981963244" target="_blank" rel="noopener noreferrer" 
+               class="bg-brand-accent hover:bg-red-600 text-white px-5 py-2.5 rounded-xl font-semibold text-sm transition-all duration-300 hover:shadow-[0_0_20px_rgba(255,51,75,0.4)] transform hover:-translate-y-0.5">
+                Pedir Agora
+            </a>
+        </div>
+    </header>
+
+    <section class="relative min-h-screen flex items-center justify-center pt-24 pb-16 px-6 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=2070&auto=format&fit=crop" 
+                 alt="Sushi Premium background" 
+                 class="w-full h-full object-cover object-center opacity-30 scale-105 transform origin-center">
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/80 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-brand-dark/90 via-transparent to-brand-dark/90"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto text-center mt-12">
+            <span class="hero-anim inline-block py-1.5 px-4 rounded-full glass text-xs font-semibold tracking-wider text-brand-gold uppercase mb-6">
+                📍 Ibirapitanga-BA
+            </span>
+            <h1 class="hero-anim font-display text-5xl sm:text-7xl lg:text-8xl font-bold tracking-tight text-white mb-6 leading-[1.05]">
+                O sushi que <br class="hidden sm:inline"><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-200 to-brand-accent">faltava na cidade.</span>
+            </h1>
+            <p class="hero-anim text-lg sm:text-xl text-brand-muted max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                Feito com amor por @joe_vasconcelos e @brunanascimento__. Ingredientes selecionados, frescor absoluto e uma experiência incomparável.
+            </p>
+            <div class="hero-anim flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://api.whatsapp.com/send?phone=5573981963244" target="_blank" rel="noopener noreferrer" 
+                   class="w-full sm:w-auto bg-brand-accent hover:bg-red-600 text-white px-8 py-4 rounded-xl font-bold text-base transition-all duration-300 hover:shadow-[0_0_30px_rgba(255,51,75,0.5)] transform hover:-translate-y-1 text-center">
+                    Fazer Pedido no WhatsApp 🥢
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-6 border-y border-white/5 bg-brand-dark/50 overflow-hidden">
+        <div class="marquee-content whitespace-nowrap flex items-center gap-12 font-display text-sm tracking-widest text-brand-muted/70 uppercase">
+            <span>• INGREDIENTES FRESCOS</span>
+            <span>• ENTREGA RÁPIDA</span>
+            <span>• IBIRAPITANGA - BA</span>
+            <span>• SUSHI ARTESANAL</span>
+            <span>• QUALIDADE PREMIUM</span>
+            <span>• INGREDIENTES FRESCOS</span>
+            <span>• ENTREGA RÁPIDA</span>
+            <span>• IBIRAPITANGA - BA</span>
+            <span>• SUSHI ARTESANAL</span>
+            <span>• QUALIDADE PREMIUM</span>
+        </div>
+    </section>
+
+    <section id="diferenciais" class="py-28 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16 scroll-reveal">
+            <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mb-4">
+                Padrão Elevado em Cada Detalhe
+            </h2>
+            <p class="text-brand-muted max-w-xl mx-auto">
+                Não é apenas comida, é uma experiência gastronômica pensada para surpreender seu paladar.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="scroll-reveal md:col-span-2 glass-card rounded-3xl p-8 sm:p-10 relative overflow-hidden group hover:border-white/20 transition-all">
+                <div class="absolute inset-0 bg-gradient-to-r from-brand-accent/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                <div class="relative z-10 max-w-md">
+                    <span class="text-brand-accent text-3xl mb-4 block">🐟</span>
+                    <h3 class="font-display text-2xl font-bold text-white mb-3">Frescor Incomparável</h3>
+                    <p class="text-brand-muted leading-relaxed">
+                        Seleção rigorosa de insumos todos os dias. Garantimos que cada peça chegue à sua mesa com a textura e sabor perfeitos.
+                    </p>
+                </div>
+            </div>
+
+            <div class="scroll-reveal glass-card rounded-3xl p-8 sm:p-10 relative overflow-hidden group hover:border-white/20 transition-all">
+                <span class="text-brand-gold text-3xl mb-4 block">❤️</span>
+                <h3 class="font-display text-2xl font-bold text-white mb-3">Feito com Amor</h3>
+                <p class="text-brand-muted leading-relaxed">
+                    Preparado manualmente pelos fundadores Joe e Bruna, unindo dedicação e aperfeiçoamento constante.
+                </p>
+            </div>
+
+            <div class="scroll-reveal glass-card rounded-3xl p-8 sm:p-10 relative overflow-hidden group hover:border-white/20 transition-all">
+                <span class="text-brand-accent text-3xl mb-4 block">🛵</span>
+                <h3 class="font-display text-2xl font-bold text-white mb-3">Delivery Ágil</h3>
+                <p class="text-brand-muted leading-relaxed">
+                    Embalagens seguras e bem estruturadas para manter a apresentação impecável até a sua porta.
+                </p>
+            </div>
+
+            <div class="scroll-reveal md:col-span-2 glass-card rounded-3xl p-8 sm:p-10 relative overflow-hidden group hover:border-white/20 transition-all">
+                <div class="relative z-10 max-w-md">
+                    <span class="text-brand-gold text-3xl mb-4 block">✨</span>
+                    <h3 class="font-display text-2xl font-bold text-white mb-3">Visual Impecável</h3>
+                    <p class="text-brand-muted leading-relaxed">
+                        Combinações modernas, cortes precisos e finalizações refinadas para transformar seu jantar em um momento especial.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="scroll-reveal relative">
+                <div class="relative z-10 rounded-3xl overflow-hidden border border-white/10 shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?q=80&w=1632&auto=format&fit=crop" 
+                         alt="Sushiman preparando prato" 
+                         class="w-full h-[500px] object-cover">
+                </div>
+                <div class="absolute -bottom-6 -right-6 w-2/3 h-2/3 bg-brand-accent/20 rounded-3xl -z-0 blur-2xl"></div>
+            </div>
+
+            <div class="scroll-reveal space-y-6">
+                <span class="text-brand-accent font-semibold tracking-wider text-sm uppercase">Nossa História</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-bold text-white leading-tight">
+                    Paixão por sushi, entregue onde você estiver.
+                </h2>
+                <p class="text-brand-muted text-lg leading-relaxed">
+                    O <strong>JB Sushi Delivery</strong> nasceu do desejo de trazer para Ibirapitanga uma opção de culinária japonesa realmente artesanal, moderna e rigorosa no padrão de qualidade.
+                </p>
+                <p class="text-brand-muted leading-relaxed">
+                    Comandado por <strong>@joe_vasconcelos</strong> e <strong>@brunanascimento__</strong>, cada combinado é montado com carinho e ingredientes frescos, garantindo a melhor experiência no conforto da sua casa.
+                </p>
+                <div class="pt-4">
+                    <a href="https://api.whatsapp.com/send?phone=5573981963244" target="_blank" rel="noopener noreferrer" 
+                       class="inline-flex items-center gap-2 text-white font-bold hover:text-brand-accent transition-colors">
+                        <span>Fazer pedido pelo WhatsApp</span>
+                        <span>→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-5xl mx-auto text-center">
+        <div class="scroll-reveal glass-card rounded-3xl p-10 sm:p-16 border border-brand-accent/20 relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-r from-brand-accent/10 via-transparent to-brand-accent/10"></div>
+            <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mb-6 relative z-10">
+                Pronto para saborear o melhor sushi?
+            </h2>
+            <p class="text-brand-muted text-lg max-w-xl mx-auto mb-8 relative z-10">
+                Faça seu pedido agora diretamente pelo nosso WhatsApp e receba em casa com praticidade.
+            </p>
+            <a href="https://api.whatsapp.com/send?phone=5573981963244" target="_blank" rel="noopener noreferrer" 
+               class="inline-block relative z-10 bg-brand-accent hover:bg-red-600 text-white px-10 py-5 rounded-2xl font-bold text-lg transition-all duration-300 hover:shadow-[0_0_35px_rgba(255,51,75,0.6)] transform hover:-translate-y-1">
+                Pedir pelo WhatsApp 🍣
+            </a>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 border-t border-white/5 text-center text-xs text-brand-muted">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="font-display font-bold text-white text-base">
+                <span class="text-brand-accent">JB</span> SUSHI DELIVERY
+            </div>
+            <p>📍 Ibirapitanga-BA • Por @joe_vasconcelos e @brunanascimento__</p>
+            <p>Copyright 2026 delivery de sushi. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        gsap.from(".hero-anim", {
+            y: 40,
+            opacity: 0,
+            duration: 1,
+            stagger: 0.15,
+            ease: "power3.out"
+        });
+
+        gsap.utils.toArray(".scroll-reveal").forEach((el) => {
+            gsap.from(el, {
+                scrollTrigger: {
+                    trigger: el,
+                    start: "top 85%",
+                    toggleActions: "play none none none"
+                },
+                y: 30,
+                opacity: 0,
+                duration: 0.8,
+                ease: "power2.out"
+            });
+        });
+    </script>
+</body>
+</html>
